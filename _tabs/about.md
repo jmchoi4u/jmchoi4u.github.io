@@ -26,4 +26,3 @@ order: 3
 - GitHub: [jmchoi4u](https://github.com/jmchoi4u)
 - LinkedIn: [jmchoi4u](https://www.linkedin.com/in/jmchoi4u)
 - Instagram: [jaemin.sta](https://www.instagram.com/jaemin.sta/)
-- Email: [jmchoi4u@gmail.com](mailto:jmchoi4u@gmail.com)
